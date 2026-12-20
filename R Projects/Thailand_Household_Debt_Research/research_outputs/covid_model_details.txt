@@ -1,0 +1,29 @@
+
+Time series regression with "ts" data:
+Start = 3, End = 50
+
+Call:
+dynlm::dynlm(formula = full_formula, data = data, start = start, 
+    end = end)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-4.0846 -0.8684  0.0755  0.9584  3.7118 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)    
+(Intercept)       16.8180     7.2225   2.329 0.025022 *  
+L(GDP_Growth, 1)   0.1803     0.1639   1.100 0.277980    
+Debt_GDP          -2.6483     0.3500  -7.566 3.10e-09 ***
+L(Debt_GDP, 1)     3.1824     0.6005   5.300 4.54e-06 ***
+L(Debt_GDP, 2)    -0.6495     0.4692  -1.384 0.173888    
+NPL               -7.9952     2.2345  -3.578 0.000925 ***
+L(NPL, 1)          6.3525     2.4872   2.554 0.014560 *  
+COVID             -0.8596     0.9590  -0.896 0.375434    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.519 on 40 degrees of freedom
+Multiple R-squared:  0.8014,	Adjusted R-squared:  0.7666 
+F-statistic: 23.05 on 7 and 40 DF,  p-value: 3.591e-12
+

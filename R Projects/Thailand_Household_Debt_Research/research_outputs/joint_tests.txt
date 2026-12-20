@@ -1,0 +1,35 @@
+
+========== Debt_all_lags ==========
+Linear hypothesis test
+
+Hypothesis:
+Debt_GDP = 0
+L(Debt_GDP,0
+L(Debt_GDP, 2) = 0
+
+Model 1: restricted model
+Model 2: GDP_Growth ~ L(GDP_Growth, 1) + Debt_GDP + L(Debt_GDP, 1) + L(Debt_GDP, 
+    2) + NPL + L(NPL, 1)
+
+  Res.Df     RSS Df Sum of Sq      F    Pr(>F)    
+1     44 284.877                                  
+2     41  94.104  3    190.77 27.706 5.922e-10 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+========== NPL_all_lags ==========
+Linear hypothesis test
+
+Hypothesis:
+NPL = 0
+L(NPL,0
+
+Model 1: restricted model
+Model 2: GDP_Growth ~ L(GDP_Growth, 1) + Debt_GDP + L(Debt_GDP, 1) + L(Debt_GDP, 
+    2) + NPL + L(NPL, 1)
+
+  Res.Df     RSS Df Sum of Sq      F    Pr(>F)    
+1     43 132.105                                  
+2     41  94.104  2    38.002 8.2785 0.0009551 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

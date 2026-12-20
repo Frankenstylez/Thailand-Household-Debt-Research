@@ -1,0 +1,11 @@
+Research: Household debt quantity, debt quality and GDP growth in Thailand
+Data: 2013Q1--2025Q2, 50 quarterly observations; estimation n = 48
+Dependent variable: real GDP year-on-year growth (%)
+Explanatory variables: household debt/nominal GDP (%) and household gross NPL (%)
+ARDL lag selection: exhaustive AIC search; maximum lag 2 quarters
+Interpretation: conditional dynamic associations; NOT causal estimates
+Caution: GDP in Debt/GDP denominator; possible endogeneity/mechanical association
+Caution: baseline RESET rejects; do not claim adequate specification
+Caution: no cointegration/bounds or ECM claim; no potential-output-gap measure
+NPL source labels and splice flags must be verified against original metadata
+Input import script and underlying dataset must accompany this code

@@ -1,0 +1,5 @@
+All estimates are in-sample associations, NOT causal effects.
+Ramsey RESET rejects; model specification is a limitation.
+Cointegration and ECM are not established by this script.
+NPL and Debt/GDP definitions are documented in the supplied source workbook.
+Paper Table 2 GDP specifications must be checked against original R outputs; disagreement is NOT silently corrected.

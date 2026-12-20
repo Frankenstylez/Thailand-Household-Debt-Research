@@ -1,0 +1,89 @@
+
+========== GDP_ADF_level ==========
+Test statistic:
+               tau2     phi1
+statistic -1.968631 1.951363
+Critical values:
+      1pct  5pct 10pct
+tau2 -3.58 -2.93 -2.60
+phi1  7.06  4.86  3.94
+
+========== GDP_PP_level ==========
+Test statistic:
+[1] -3.61153
+Critical values:
+                     1pct      5pct     10pct
+critical values -3.568111 -2.921459 -2.598313
+
+========== GDP_KPSS_level ==========
+Test statistic:
+[1] 0.1214553
+Critical values:
+                10pct  5pct 2.5pct  1pct
+critical values 0.347 0.463  0.574 0.739
+
+========== Debt_ADF_level ==========
+Test statistic:
+               tau3     phi2     phi3
+statistic -2.218953 1.771906 2.650982
+Critical values:
+      1pct  5pct 10pct
+tau3 -4.15 -3.50 -3.18
+phi2  7.02  5.13  4.31
+phi3  9.31  6.73  5.61
+
+========== Debt_ADF_diff ==========
+Test statistic:
+               tau2     phi1
+statistic -2.519517 3.205579
+Critical values:
+      1pct  5pct 10pct
+tau2 -3.58 -2.93 -2.60
+phi1  7.06  4.86  3.94
+
+========== Debt_PP_diff ==========
+Test statistic:
+[1] -3.404874
+Critical values:
+                     1pct     5pct     10pct
+critical values -3.571174 -2.92277 -2.599003
+
+========== Debt_KPSS_diff ==========
+Test statistic:
+[1] 0.2438647
+Critical values:
+                10pct  5pct 2.5pct  1pct
+critical values 0.347 0.463  0.574 0.739
+
+========== NPL_ADF_level ==========
+Test statistic:
+              tau3     phi2     phi3
+statistic -2.66921 2.844881 3.704013
+Critical values:
+      1pct  5pct 10pct
+tau3 -4.15 -3.50 -3.18
+phi2  7.02  5.13  4.31
+phi3  9.31  6.73  5.61
+
+========== NPL_ADF_diff ==========
+Test statistic:
+               tau2     phi1
+statistic -2.791219 3.921885
+Critical values:
+      1pct  5pct 10pct
+tau2 -3.58 -2.93 -2.60
+phi1  7.06  4.86  3.94
+
+========== NPL_PP_diff ==========
+Test statistic:
+[1] -8.173586
+Critical values:
+                     1pct     5pct     10pct
+critical values -3.571174 -2.92277 -2.599003
+
+========== NPL_KPSS_diff ==========
+Test statistic:
+[1] 0.1258106
+Critical values:
+                10pct  5pct 2.5pct  1pct
+critical values 0.347 0.463  0.574 0.739
